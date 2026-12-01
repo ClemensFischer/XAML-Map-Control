@@ -16,7 +16,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Avalonia" Version="12.2.0" />
+        <PackageReference Include="Avalonia" Version="12.2.1" />
         <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" Version="11.0.0" />
         <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="11.0.0" />
     </ItemGroup>

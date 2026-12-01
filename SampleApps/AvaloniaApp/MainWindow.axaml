@@ -139,7 +139,8 @@
                     <map:MapTileLayer
                         TileSource="https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png"
                         SourceName="OpenTopoMap"
-                        Description="© [OpenTopoMap](https://opentopomap.org/) © [OpenStreetMap contributors](http://www.openstreetmap.org/copyright)"/>
+                        Description="© [OpenTopoMap](https://opentopomap.org/) © [OpenStreetMap contributors](http://www.openstreetmap.org/copyright)"
+                        MaxZoomLevel="17"/>
                 </tools:MapLayerMenuItem>
                 <tools:MapLayerMenuItem Text="TopPlusOpen WMTS">
                     <map:WmtsTileLayer
